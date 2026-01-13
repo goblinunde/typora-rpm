@@ -1,0 +1,57 @@
+# ==========================
+# 系统与编辑器
+# ==========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# ==========================
+# 依赖目录
+# ==========================
+node_modules/
+.pnp
+.pnp.js
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+
+# ==========================
+# 构建与打包
+# ==========================
+*.o
+*.out
+build/
+release/
+resource/
+rpmbrowser-repack/
+
+# ==========================
+# 大文件忽略 (精准屏蔽)
+# ==========================
+# 忽略特定的超大二进制文件 (170MB)，但保留目录结构
+typora-1.9.3/usr/share/typora/Typora
+
+# 根据你的配置，这里也忽略了安装包 (如果你想上传 rpm/deb，请删除下面两行)
+*.deb
+*.rpm
+
+# ==========================
+# 日志与敏感信息
+# ==========================
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.env
+.env.local
